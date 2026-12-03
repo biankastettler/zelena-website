@@ -38,4 +38,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://zelena-cbd.ch/sitemap.xml
+Sitemap: https://zelena-cbd.com/sitemap.xml

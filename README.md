@@ -17,12 +17,11 @@ Statische Seite ohne Build-Schritt – Hosting bei Hostinger (Git-Deployment nac
 | `site.webmanifest` | Web-App-Manifest (Icons, Theme-Farbe) |
 | `.htaccess` | Hostinger/Apache: HTTPS-Weiterleitung, Security-Header, Caching |
 
-## Vor dem Livegang anpassen
+## Live
 
-1. **Domain:** `https://zelena-cbd.ch` ist ein Platzhalter. Suchen & Ersetzen in `index.html`, `sitemap.xml`, `robots.txt`, `llms.txt`.
-2. **Mailadresse:** In `index.html` die Konstante `INVEST_MAIL` (aktuell `invest@zelena-cbd.ch`).
-3. **Platzhalter im Lizenz-Abschnitt:** Lizenznummer, Behörde, Name des Professors und des Spitals (gestrichelt markiert, `class="ph"`).
-4. **Rendite-Aussage** (Ziel: Einlage verdoppeln in bis zu 2 Jahren) rechtlich prüfen lassen (FIDLEG/UWG).
+https://zelena-cbd.com – Hostinger, Auto-Deployment aus `main`. Investoren-Mail: info@zelena-cbd.com.
+
+Offen: Rendite-Aussage (Ziel: Einlage verdoppeln in bis zu 2 Jahren) rechtlich prüfen lassen (FIDLEG/UWG).
 
 ## Sprachen
 
